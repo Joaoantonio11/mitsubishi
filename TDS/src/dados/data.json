@@ -1,0 +1,37 @@
+[
+  {
+    "id": 1,
+    "nome": "Lancer Evolution X",
+    "preco": 250000,
+    "descricao": "O lendário sedã esportivo com tração integral S-AWC e motor turbo de 2.0L. Desempenho de rally para as ruas.",
+    "imagem": "https://images.unsplash.com/photo-1617469767053-d3b503a0bd9e?w=800"
+  },
+  {
+    "id": 2,
+    "nome": "Pajero Sport",
+    "preco": 340000,
+    "descricao": "Um SUV robusto com motor Diesel de alta performance, 7 lugares e capacidade off-road extrema 4x4.",
+    "imagem": "https://images.unsplash.com/photo-1533473359331-0135ef1b58bf?w=800"
+  },
+  {
+    "id": 3,
+    "nome": "L200 Triton Savana",
+    "preco": 290000,
+    "descricao": "A picape feita para o barro. Snorkel integrado, pneus M/T e tração Super Select II.",
+    "imagem": "https://images.unsplash.com/photo-1533555623597-400fb5802375?w=800"
+  },
+  {
+    "id": 4,
+    "nome": "Eclipse Cross",
+    "preco": 210000,
+    "descricao": "Design arrojado e tecnologia avançada. Motor MIVEC Turbo e um interior focado no conforto do motorista.",
+    "imagem": "https://images.unsplash.com/photo-1549399542-7e3f8b79c341?w=800"
+  },
+  {
+    "id": 5,
+    "nome": "Outlander",
+    "preco": 280000,
+    "descricao": "Espaço, luxo e eficiência. SUV familiar com opção de motorização híbrida (PHEV) e muita segurança.",
+    "imagem": "https://images.unsplash.com/photo-1568605117036-5fe5e7bab0b7?w=800"
+  }
+]
